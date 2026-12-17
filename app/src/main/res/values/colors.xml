@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 浅色模式的窗口底色(与 ScheduleBackground 顶部 #EDEEF7 同色系) -->
+    <color name="window_background">#EDEEF7</color>
+
+    <!-- 桌面小组件配色(与 widget/ScheduleWidget.kt 里的 ColorProvider 保持同值) -->
+    <color name="widget_card_bg">#F8E3EF</color>
+    <color name="widget_title_ink">#45405C</color>
+    <color name="widget_empty_ink">#7E7689</color>
+</resources>

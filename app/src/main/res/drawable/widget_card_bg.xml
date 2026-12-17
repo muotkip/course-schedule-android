@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  小组件占位布局(initialLayout)的卡片底色。
+  与真实小组件的 CardBg #F8E3EF 同值,所以"加完到数据读出来"这一瞬间不会有跳色。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/widget_card_bg" />
+    <corners android:radius="26dp" />
+</shape>

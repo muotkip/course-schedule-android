@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 顶部标题条 -->
+    <path
+        android:fillColor="#FF3D6FE0"
+        android:pathData="M26,26 L82,26 A6,6 0 0 1 88,32 L88,38 L20,38 L20,32 A6,6 0 0 1 26,26 z" />
+
+    <!-- 课程卡片 1 -->
+    <path
+        android:fillColor="#FF7FA0F0"
+        android:pathData="M20,42 L44,42 A4,4 0 0 1 48,46 L48,62 A4,4 0 0 1 44,66 L20,66 A4,4 0 0 1 16,62 L16,46 A4,4 0 0 1 20,42 z" />
+
+    <!-- 课程卡片 2 -->
+    <path
+        android:fillColor="#FF9BBEF5"
+        android:pathData="M60,42 L88,42 A4,4 0 0 1 92,46 L92,56 A4,4 0 0 1 88,60 L60,60 A4,4 0 0 1 56,56 L56,46 A4,4 0 0 1 60,42 z" />
+
+    <!-- 课程卡片 3 -->
+    <path
+        android:fillColor="#FFC9D9FA"
+        android:pathData="M20,70 L60,70 A4,4 0 0 1 64,74 L64,84 A4,4 0 0 1 60,88 L20,88 A4,4 0 0 1 16,84 L16,74 A4,4 0 0 1 20,70 z" />
+
+    <!-- 课程卡片 4 -->
+    <path
+        android:fillColor="#FFE3EAFB"
+        android:pathData="M68,64 L88,64 A4,4 0 0 1 92,68 L92,84 A4,4 0 0 1 88,88 L68,88 A4,4 0 0 1 64,84 L64,68 A4,4 0 0 1 68,64 z" />
+</vector>

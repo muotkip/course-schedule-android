@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  小组件的「轮询」被彻底关掉了:updatePeriodMillis = 0。
+
+  老配置是 1800000(30 分钟),一天要唤醒并重绘 48 次 —— 对"今天还有哪些课"这种
+  一天只变几次的内容纯属浪费。现在改成由 WidgetUpdater 在
+  「下一门课开始 / 上一门课结束 / 跨零点」这些真正会变的时刻定点唤醒,
+  并且用的是**不唤醒 CPU** 的 RTC 闹钟。
+
+  previewImage 是给「添加小组件」列表用的缩略图:**不能省**。
+  国产桌面(小米/华为/荣耀/OPPO/vivo)高度依赖它 —— 缺了这张图,
+  轻则该条目显示成一块空白灰块,重则该小组件在列表里压根找不到,
+  用户看到的现象就是"点添加没反应 / 手动也找不到我这个小部件"。
+  图片由 _debug/make_widget_preview.py 生成,与 ScheduleWidget.kt 的配色一致。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description"
+    android:initialLayout="@layout/widget_loading"
+    android:label="@string/widget_label"
+    android:minWidth="250dp"
+    android:minHeight="180dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="60dp"
+    android:previewImage="@drawable/widget_preview"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        注意:状态栏交给 MainActivity 的 enableEdgeToEdge() 统一管理
+        (它会按系统深浅色自动切换图标明暗),这里不要再写死 windowLightStatusBar,
+        否则启动瞬间和运行期会出现两套不一致的表现。
+        windowBackground 用来兜住"冷启动到首帧"的那一瞬间,改成与课表页
+        渐变顶部同色,避免深色模式下先闪一下白屏。
+    -->
+    <style name="Theme.CourseTable" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

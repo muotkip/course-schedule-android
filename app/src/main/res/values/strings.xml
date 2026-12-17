@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">课程表</string>
+    <string name="widget_label">今日课程</string>
+    <string name="widget_description">今天还剩哪些课,一目了然;上完的课会自动消失</string>
+    <!-- 小组件首次绘制前的占位文案 -->
+    <string name="widget_loading">正在读取今天的课…</string>
+</resources>

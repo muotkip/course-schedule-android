@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  小组件「首次绘制之前」的占位布局。
+
+  刻意**不用** Glance 自带的 glance_default_loading_layout:那是一个中性的灰白占位,
+  部分国产桌面会把它当成"这个小部件是空的",加完桌面上只看到一块空白 ——
+  用户自然会以为"添加失败了"。这里用与真实小组件同一套配色
+  (浅粉卡片 + 标题 + 「正在读取今天的课…」),从加上的第一帧起观感就是对的。
+
+  约束:appwidget 的布局只能使用 RemoteViews 支持的控件
+  (LinearLayout / TextView 等),不能放自定义 View,也不能用 ConstraintLayout。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_card_bg"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/widget_label"
+        android:textColor="@color/widget_title_ink"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="@string/widget_loading"
+        android:textColor="@color/widget_empty_ink"
+        android:textSize="15sp" />
+</LinearLayout>
